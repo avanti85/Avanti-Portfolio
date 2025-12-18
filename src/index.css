@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes textChange {
+  0%, 45% {
+    transform: translateY(0%);
+  }
+  50%, 95% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+.animate-textChange {
+  animation: textChange 5s ease-in-out infinite;
+}
